@@ -42,6 +42,8 @@
 [Bb]uild/
 [Bb]uild-*/
 cmake-build-*/
+arm64/
+x64/
 
 # CMake generated files
 CMakeFiles/
