@@ -1,0 +1,13 @@
+<Solution>
+  <Configurations>
+    <Platform Name="arm64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="LICENSE" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="Tetris/Tetris.vcxproj" Id="f57bf95e-6512-4029-a2fc-a264d9b97354" />
+</Solution>
