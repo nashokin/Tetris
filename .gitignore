@@ -1,7 +1,28 @@
-#Visual Studio
-.vs/**
-x64/**
-Tetris/x64/**
+# Visual Studio
+# Compilation output directories
+x64/
+x86/
+arm64
+Debug/
+Release/
+bin/
+obj/
+
+# Visual Studio debugging and compilation files
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.pch
+*.ipch
+*.tlog
+*.lastbuildstate
+*.VC.db
+*.VC.opendb
+
+# User-specific Visual Studio settings
+*.user
+*.suo
 
 # Prerequisites
 *.d
